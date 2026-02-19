@@ -1,14 +1,14 @@
 <script type="text/template" id="story-template">
-  <div class="row story-preview">
-    <div class="col-md-3">
+  <div class="row-fluid story-preview">
+    <div class="span3">
       <div class="story-starred">
-        <i class="fa {{ if(is_starred) { }}fa-star{{ } else { }}fa-star-o{{ } }}"></i>
+        <i class="icon-star{{ if(!is_starred) { }}-empty{{ } }}"></i>
       </div>
       <p class="blog-title">
         {{= source }}
       </p>
     </div>
-    <div class="col-md-9">
+    <div class="span9">
       <p class="story-details">
         <span class="story-title">
           {{= headline }}
@@ -20,19 +20,19 @@
     </div>
   </div>
 
-  <div class="story-body-container">
+  <div class="story-body-container" class="row-fluid">
     <div class="story-body">
       <h1>
         <a href="{{= permalink }}">{{= title }}</a>
         {{ if (enclosure_url) { }}
           <a class="story-enclosure" target="_blank" href="{{= enclosure_url }}">
-            <i class="fa fa-download"></i>
+            <i class="icon-download"></i>
           </a>
         {{ } }}
       </h1>
       {{= body }}
     </div>
-    <div class="row story-actions-container">
+    <div class="row-fluid story-actions-container">
       <div class="pull-left">
         <span class="story-published">
           {{= pretty_date }}
@@ -40,13 +40,13 @@
       </div>
       <div class="pull-right story-actions">
         <div class="story-keep-unread">
-          <i class="fa {{ if(keep_unread) { }}fa-check{{ } else { }}fa-square-o{{ } }}"></i> <%= I18n.t('stories.keep_unread') %>
+          <i class="icon-check{{ if(!keep_unread) { }}-empty{{ } }}"></i> <%= I18n.t('stories.keep_unread') %>
         </div>
         <div class="story-starred">
-          <i class="fa {{ if(is_starred) { }}fa-star{{ } else { }}fa-star-o{{ } }}"></i>
+          <i class="icon-star{{ if(!is_starred) { }}-empty{{ } }}"></i>
         </div>
         <a class="story-permalink" target="_blank" href="{{= permalink }}">
-          <i class="fa fa-external-link"></i>
+          <i class="icon-external-link"></i>
         </a>
       </div>
     </div>

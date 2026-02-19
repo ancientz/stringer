@@ -11,28 +11,23 @@ gem "rails", "~> 8.1.0"
 
 gem "bcrypt"
 gem "bootsnap", require: false
-gem "cssbundling-rails"
 gem "feedbag"
 gem "feedjira"
-gem "goldiloader"
 gem "good_job", "~> 4.13.0"
 gem "httparty"
-gem "jsbundling-rails"
 gem "nokogiri", "~> 1.19.0"
 gem "pg"
-gem "propshaft"
 gem "puma", "~> 7.0"
 gem "rack-ssl"
 gem "sass"
-gem "stimulus-rails"
+gem "sprockets"
+gem "sprockets-rails"
 gem "stripe"
-gem "strong_migrations"
 gem "thread"
-gem "turbo-rails"
+gem "uglifier"
 gem "will_paginate"
 
 group :development do
-  gem "brakeman", require: false
   gem "rubocop", require: false
   gem "rubocop-capybara", require: false
   gem "rubocop-factory_bot", require: false
@@ -44,12 +39,10 @@ group :development do
 end
 
 group :development, :test do
-  gem "bundler-audit", require: false
   gem "capybara"
   gem "coveralls_reborn", require: false
   gem "debug"
   gem "factory_bot"
-  gem "factory_bot_rails", require: false
   gem "pry-byebug"
   gem "rspec"
   gem "rspec-rails"
@@ -59,7 +52,6 @@ end
 
 group :test do
   gem "axe-core-rspec"
-  gem "rspec_junit_formatter"
   gem "selenium-webdriver"
   gem "webdrivers"
   gem "with_model"

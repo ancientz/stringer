@@ -1,4 +1,6 @@
-@import "./custom.css";
+/*
+  *= require_tree .
+*/
 
 html, body {
   height: 100%;
@@ -8,43 +10,6 @@ html, body {
 body {
   background-color: #FAF2E5;
   overflow-x: hidden;
-  font: 14px/1.231 "Lato", sans-serif;
-}
-
-a {
-  color: #1abc9c;
-  text-decoration: underline;
-}
-
-a:hover {
-  color: #2ecc71;
-  text-decoration: none;
-}
-
-textarea,
-input[type="text"],
-input[type="password"],
-input[type="email"],
-input[type="url"],
-input[type="search"],
-input[type="tel"] {
-  border: 2px solid #dce4ec;
-  font-family: "Lato", sans-serif;
-  font-size: 14px;
-  padding: 8px 0 9px 10px;
-  border-radius: 6px;
-  box-shadow: none;
-}
-
-textarea:focus,
-input[type="text"]:focus,
-input[type="password"]:focus,
-input[type="email"]:focus,
-input[type="url"]:focus,
-input[type="search"]:focus,
-input[type="tel"]:focus {
-  border-color: #484948;
-  box-shadow: none;
 }
 
 hr {
@@ -91,11 +56,11 @@ code {
 }
 
 @media (max-width: 768px) {
-  #footer .row > * {
+  #footer .row-fluid > * {
     display: none;
   }
 
-  #footer .row > .col-md-8:first-child {
+  #footer .row-fluid > .span6:first-child {
     display: block;
     width: 100%;
     text-align: center;
@@ -117,9 +82,8 @@ code {
 
 #action-bar .btn {
   padding: 8px;
-  height: 34px;
-  width: 34px;
-  line-height: 18px;
+  height: 18px;
+  width: 18px;
 }
 
 #action-bar button.btn {
@@ -128,8 +92,6 @@ code {
 }
 
 .btn {
-  border: none;
-  font-size: 16.5px;
   position: relative;
   top: 0px;
   background-color: #484948;
@@ -277,11 +239,11 @@ li.story.open .story-preview {
   margin-right: 13px;
 }
 
-li.story .fa-star {
+li.story .icon-star {
   color: #F67100;
 }
 
-li.story .fa-star-o {
+li.story .icon-star-empty {
   color: #e5e5e5;
 }
 
@@ -290,11 +252,6 @@ li.story .fa-star-o {
   margin-right: 20px;
   margin-bottom: 10px;
   text-align: left;
-}
-
-.story-body img {
-  max-width: 100%;
-  height: auto;
 }
 
 .story-body h1, .story-body h2, .story-body h3 {
@@ -462,7 +419,7 @@ li.feed .feed-last-updated {
     display: none;
   }
 
-  li.feed .row .col-md-2 {
+  li.feed .row-fluid .span2 {
     float: right;
     margin-right: 21px;
   }
@@ -553,8 +510,8 @@ li.feed .remove-feed a:hover {
   text-align: center;
 }
 
-.setup .form-group input {
-  width: 350px;
+.setup .control-group input {
+  width: 210px;
 }
 
 .setup .field-icon {
@@ -570,11 +527,11 @@ li.feed .remove-feed a:hover {
   transition: 0.25s;
 }
 
-.setup .form-group input:focus + .field-icon {
+.setup .control-group input:focus + .field-icon {
   color: #484948;
 }
 
-.setup .form-group input:focus ~ .field-label {
+.setup .control-group input:focus ~ .field-label {
   color: #484948;
 }
 
@@ -603,7 +560,7 @@ li.feed .remove-feed a:hover {
   width: 244px;
 }
 
-.setup .form-group {
+.setup .control-group {
   position: relative;
 }
 

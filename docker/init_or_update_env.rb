@@ -1,10 +1,8 @@
 # frozen_string_literal: true
 
-require "securerandom"
-
 module Secrets
   def self.generate_secret(length)
-    SecureRandom.hex(length)
+    `openssl rand -hex #{length}`.strip
   end
 end
 
